@@ -1,1 +1,45 @@
-Welcome to the Scripts wiki!
+<p>AdobeHDS is a php script to join HDS fragments into flv file. you can either use <strong>mainfest</strong> switch or use any download manager with batch capabilities to download the fragments. f4f extension is optional.</p>
+<p>if you fragments are serially numbered without a base filename (1.f4f, 2.f4f.......99.f4f) then you can run the script without any parameter and it will look for the fragments in current directory and output will be saved as Joined.flv.</p>
+<p>However if your fragments are named with base filename (MyVideo-Seg1-Frag1.f4f, MyVideo-Seg1-Frag2.f4f.........MyVideo-Seg1-Frag99.f4f) then you can pass the base filename with <strong>fragments</strong> parameter to the script and it will look for the fragments starting with this name and output will be saved as MyVideo-Seg1-Frag.flv.</p>
+<p>Usage:</p>
+<pre>
+php AdobeHDS.php --manifest <strong>&quot;your_manifest_url&quot;</strong> --delete</pre>
+<p>1.f4f, 2.f4f.......99.f4f</p>
+<pre>php AdobeHDS.php</pre>
+<p>MyVideo-Seg1-Frag1.f4f, MyVideo-Seg1-Frag2.f4f.........MyVideo-Seg1-Frag99.f4f</p>
+<pre>
+php AdobeHDS.php MyVideo-Seg1-Frag
+</pre>
+<p>You can use script with following switches:</p>
+<pre>
+ --help              displays this help
+ --debug             show debug ouput
+ --delete            delete fragments after processing
+ --rename            rename fragments sequentially before processing
+ --auth      [param] authentication string for fragment requests
+ --fragments [param] base filename for fragments
+ --manifest  [param] manifest file for downloading of fragments
+ --outdir    [param] destination folder for output file
+ --parallel  [param] number of fragments to download simultaneously
+ --proxy     [param] use proxy for downloading of fragments
+ --quality   [param] selected quality level (low|medium|high) or exact bitrate
+ --useragent [param] User-Agent to use for emulation of browser requests
+</pre>
+<p><strong>Proper switch usage:</strong></p>
+<p>
+1. [Useragent](http://stream-recorder.com/forum/showpost.php?p=46905&postcount=101)<br />
+2. [Grabbing the manifest url and auth parameters with firefox](http://stream-recorder.com/forum/showpost.php?p=46912&postcount=107)<br />
+3. [Proxy](http://stream-recorder.com/forum/showpost.php?p=47056&postcount=107)</p>
+
+<center><strong>Installing PHP for dummies</strong></center>
+<p>
+1. Download [PHP 5.4](http://windows.php.net/downloads/releases/php-5.4.4-Win32-VC9-x86.zip) and extract it to C:\PHP folder.<br />
+2. Download [PHP.ini](http://www.mediafire.com/file/yu86i2l12eae9m9/PHP.ini) and copy it to the same folder.<br />
+3. Right click on &quot;My Computer&quot; and go to Properties-&gt;Advanced-&gt;Environment Variables and add following string to the end of <strong>Path </strong>Variable.</p>
+<pre>
+<span style="color:#ff0000;">;</span>C:\PHP</pre>
+<p>4. Open cmd prompt and type <strong>php -v</strong>. if you have done above steps correctly then you will see something like following.</p>
+<pre>
+PHP 5.4.4 (cli) (built: Jun 13 2012 21:27:06)
+Copyright (c) 1997-2012 The PHP Group
+Zend Engine v2.4.0, Copyright (c) 1998-2012 Zend Technologies</pre>
