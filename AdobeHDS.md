@@ -27,14 +27,14 @@ php AdobeHDS.php MyVideo-Seg1-Frag
 </pre>
 <p><strong>Proper switch usage:</strong></p>
 <p>
-1. [Useragent](http://stream-recorder.com/forum/showpost.php?p=46905&postcount=101)<br />
-2. [Grabbing the manifest url and auth parameters with firefox](http://stream-recorder.com/forum/showpost.php?p=46912&postcount=107)<br />
-3. [Proxy](http://stream-recorder.com/forum/showpost.php?p=47056&postcount=107)</p>
+1. <a href=http://stream-recorder.com/forum/showpost.php?p=46905&postcount=101>Useragent</a><br />
+2. <a href=http://stream-recorder.com/forum/showpost.php?p=46912&postcount=107>Grabbing the manifest url and auth parameters with firefox</a><br />
+3. <a href=http://stream-recorder.com/forum/showpost.php?p=47056&postcount=107>Proxy</a></p>
 
 <center><strong>Installing PHP for dummies</strong></center>
 <p>
-1. Download [PHP 5.4](http://windows.php.net/downloads/releases/php-5.4.4-Win32-VC9-x86.zip) and extract it to C:\PHP folder.<br />
-2. Download [PHP.ini](http://www.mediafire.com/file/yu86i2l12eae9m9/PHP.ini) and copy it to the same folder.<br />
+1. Download <a href=http://windows.php.net/downloads/releases/php-5.4.4-Win32-VC9-x86.zip>PHP 5.4</a> and extract it to C:\PHP folder.<br />
+2. Download <a href=http://www.mediafire.com/file/yu86i2l12eae9m9/PHP.ini>PHP.ini</a> and copy it to the same folder.<br />
 3. Right click on &quot;My Computer&quot; and go to Properties-&gt;Advanced-&gt;Environment Variables and add following string to the end of <strong>Path </strong>Variable.</p>
 <pre>
 <span style="color:#ff0000;">;</span>C:\PHP</pre>
