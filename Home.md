@@ -1,4 +1,4 @@
-<p>AdobeHDS is a php script to join HDS fragments into flv file. you can either use <strong>mainfest</strong> switch or use any download manager with batch capabilities to download the fragments. f4f extension is optional.</p>
+<p>AdobeHDS is a php script to join HDS fragments into flv file. you can either use <strong>manifest</strong> switch or use any download manager with batch capabilities to download the fragments. f4f extension is optional.</p>
 <p>if you fragments are serially numbered without a base filename (1.f4f, 2.f4f.......99.f4f) then you can run the script without any parameter and it will look for the fragments in current directory and output will be saved as Joined.flv.</p>
 <p>However if your fragments are named with base filename (MyVideo-Seg1-Frag1.f4f, MyVideo-Seg1-Frag2.f4f.........MyVideo-Seg1-Frag99.f4f) then you can pass the base filename with <strong>fragments</strong> parameter to the script and it will look for the fragments starting with this name and output will be saved as MyVideo-Seg1-Frag.flv.</p>
 <p>Usage:</p>
@@ -13,7 +13,7 @@ php AdobeHDS.php MyVideo-Seg1-Frag
 <p>You can use script with following switches:</p>
 <pre>
  --help              displays this help
- --debug             show debug ouput
+ --debug             show debug output
  --delete            delete fragments after processing
  --rename            rename fragments sequentially before processing
  --auth      [param] authentication string for fragment requests
@@ -21,7 +21,7 @@ php AdobeHDS.php MyVideo-Seg1-Frag
  --manifest  [param] manifest file for downloading of fragments
  --outdir    [param] destination folder for output file
  --parallel  [param] number of fragments to download simultaneously
- --proxy     [param] use proxy for downloading of fragments
+ --proxy     [param] proxy for downloading of manifest
  --quality   [param] selected quality level (low|medium|high) or exact bitrate
  --useragent [param] User-Agent to use for emulation of browser requests
 </pre>
