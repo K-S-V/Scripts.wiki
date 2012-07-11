@@ -15,6 +15,7 @@ php AdobeHDS.php MyVideo-Seg1-Frag
  --help              displays this help
  --debug             show debug output
  --delete            delete fragments after processing
+ --fproxy            force proxy for downloading of fragments
  --rename            rename fragments sequentially before processing
  --auth      [param] authentication string for fragment requests
  --fragments [param] base filename for fragments
