@@ -18,6 +18,7 @@ php AdobeHDS.php MyVideo-Seg1-Frag
  --fproxy            force proxy for downloading of fragments
  --rename            rename fragments sequentially before processing
  --auth      [param] authentication string for fragment requests
+ --duration  [param] stop recording after specified number of seconds
  --fragments [param] base filename for fragments
  --manifest  [param] manifest file for downloading of fragments
  --outdir    [param] destination folder for output file
