@@ -19,12 +19,14 @@ php AdobeHDS.php MyVideo-Seg1-Frag
  --rename            rename fragments sequentially before processing
  --auth      [param] authentication string for fragment requests
  --duration  [param] stop recording after specified number of seconds
+ --filesize  [param] split live recording in chunks of specified MB
  --fragments [param] base filename for fragments
  --manifest  [param] manifest file for downloading of fragments
  --outdir    [param] destination folder for output file
  --parallel  [param] number of fragments to download simultaneously
  --proxy     [param] proxy for downloading of manifest
  --quality   [param] selected quality level (low|medium|high) or exact bitrate
+ --start     [param] start from specified fragment
  --useragent [param] User-Agent to use for emulation of browser requests
 </pre>
 <p><strong>Proper switch usage:</strong></p>
@@ -42,6 +44,7 @@ php AdobeHDS.php MyVideo-Seg1-Frag
 <span style="color:#ff0000;">;</span>C:\PHP</pre>
 <p>4. Open cmd prompt and type <strong>php -v</strong>. if you have done above steps correctly then you will see something like following.</p>
 <pre>
-PHP 5.4.4 (cli) (built: Jun 13 2012 21:27:06)
+PHP 5.4.5 (cli) (built: Jul 18 2012 22:31:03)
 Copyright (c) 1997-2012 The PHP Group
-Zend Engine v2.4.0, Copyright (c) 1998-2012 Zend Technologies</pre>
+Zend Engine v2.4.0, Copyright (c) 1998-2012 Zend Technologies
+</pre>
