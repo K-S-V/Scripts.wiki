@@ -16,6 +16,7 @@ php AdobeHDS.php MyVideo-Seg1-Frag
  --debug             show debug output
  --delete            delete fragments after processing
  --fproxy            force proxy for downloading of fragments
+ --play              dump flv file to stderr for piping
  --rename            rename fragments sequentially before processing
  --auth      [param] authentication string for fragment requests
  --duration  [param] stop live recording after specified number of seconds
@@ -33,7 +34,8 @@ php AdobeHDS.php MyVideo-Seg1-Frag
 <p>
 1. <a href=http://stream-recorder.com/forum/showpost.php?p=46905&postcount=101>Useragent</a><br />
 2. <a href=http://stream-recorder.com/forum/showpost.php?p=46912&postcount=107>Grabbing the manifest url and auth parameters with firefox</a><br />
-3. <a href=http://stream-recorder.com/forum/showpost.php?p=47056&postcount=107>Proxy</a></p>
+3. <a href=http://stream-recorder.com/forum/showpost.php?p=47056&postcount=107>Proxy</a><br />
+4. <a href=http://stream-recorder.com/forum/showpost.php?p=50333&postcount=247>Play</a></p>
 
 <center><strong>Installing PHP for dummies</strong></center>
 <p>
