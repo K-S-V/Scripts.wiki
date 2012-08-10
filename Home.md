@@ -16,11 +16,11 @@ php AdobeHDS.php MyVideo-Seg1-Frag
  --debug             show debug output
  --delete            delete fragments after processing
  --fproxy            force proxy for downloading of fragments
- --play              dump flv file to stderr for piping
+ --play              dump flv data to stderr for piping to another program
  --rename            rename fragments sequentially before processing
  --auth      [param] authentication string for fragment requests
  --duration  [param] stop live recording after specified number of seconds
- --filesize  [param] split live recording in chunks of specified MB
+ --filesize  [param] split output file in chunks of specified size (MB)
  --fragments [param] base filename for fragments
  --manifest  [param] manifest file for downloading of fragments
  --outdir    [param] destination folder for output file
