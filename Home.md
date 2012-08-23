@@ -24,6 +24,7 @@ You can use script with following switches:
  --fragments [param] base filename for fragments
  --manifest  [param] manifest file for downloading of fragments
  --outdir    [param] destination folder for output file
+ --outfile   [param] filename to use for output file
  --parallel  [param] number of fragments to download simultaneously
  --proxy     [param] proxy for downloading of manifest
  --quality   [param] selected quality level (low|medium|high) or exact bitrate
@@ -45,7 +46,7 @@ __Proper switch usage:__<br>
 <pre><strong>;</strong>C:\PHP</pre>
 4. Open cmd prompt and type __php -v__. if you have done above steps correctly then you will see something like following.
 <pre>
-PHP 5.4.5 (cli) (built: Jul 18 2012 22:31:03)
+PHP 5.4.6 (cli) (built: Aug 15 2012 21:16:03)
 Copyright (c) 1997-2012 The PHP Group
 Zend Engine v2.4.0, Copyright (c) 1998-2012 Zend Technologies
 </pre>
