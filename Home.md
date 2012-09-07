@@ -40,8 +40,8 @@ __Proper switch usage:__<br>
 
 <center>__Installing PHP for dummies__</center>
 
-1. Download [PHP 5.4](http://windows.php.net/downloads/releases/php-5.4.4-Win32-VC9-x86.zip) and extract it to __C:\PHP__ folder.<br>
-2. Download [PHP.ini](http://www.mediafire.com/file/yu86i2l12eae9m9/PHP.ini) and copy it to the same folder.<br>
+1. Download [PHP 5.4](http://windows.php.net/downloads/releases/php-5.4.6-Win32-VC9-x86.zip) and extract it to __C:\PHP__ folder.<br>
+2. Download [PHP.ini](http://www.mediafire.com/file/73pmlxqeuwdwdep/PHP.ini) and copy it to the same folder.<br>
 3. Right click on &quot;My Computer&quot; and go to __Properties-&gt;Advanced-&gt;Environment Variables__ and add following string to the end of __Path__ Variable.
 <pre><strong>;</strong>C:\PHP</pre>
 4. Open cmd prompt and type __php -v__. if you have done above steps correctly then you will see something like following.
