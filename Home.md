@@ -16,7 +16,7 @@ You can use script with following switches:
  --debug             show debug output
  --delete            delete fragments after processing
  --fproxy            force proxy for downloading of fragments
- --play              dump flv data to stderr for piping to another program
+ --play              dump live stream to stdout for piping to media player
  --rename            rename fragments sequentially before processing
  --auth      [param] authentication string for fragment requests
  --duration  [param] stop live recording after specified number of seconds
