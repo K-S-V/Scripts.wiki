@@ -18,6 +18,7 @@ You can use script with following switches:
  --fproxy            force proxy for downloading of fragments
  --play              dump live stream to stdout for piping to media player
  --rename            rename fragments sequentially before processing
+ --update            update the script to current git version
  --auth      [param] authentication string for fragment requests
  --duration  [param] stop live recording after specified number of seconds
  --filesize  [param] split output file in chunks of specified size (MB)
@@ -28,6 +29,7 @@ You can use script with following switches:
  --parallel  [param] number of fragments to download simultaneously
  --proxy     [param] proxy for downloading of manifest
  --quality   [param] selected quality level (low|medium|high) or exact bitrate
+ --referrer  [param] Referer to use for emulation of browser requests
  --start     [param] start from specified fragment
  --useragent [param] User-Agent to use for emulation of browser requests
 </pre>
