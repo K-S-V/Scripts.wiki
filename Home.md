@@ -16,11 +16,11 @@ You can use script with following switches:
  --debug             show debug output
  --delete            delete fragments after processing
  --fproxy            force proxy for downloading of fragments
- --play              dump live stream to stdout for piping to media player
+ --play              dump stream to stdout for piping to media player
  --rename            rename fragments sequentially before processing
  --update            update the script to current git version
  --auth      [param] authentication string for fragment requests
- --duration  [param] stop live recording after specified number of seconds
+ --duration  [param] stop recording after specified number of seconds
  --filesize  [param] split output file in chunks of specified size (MB)
  --fragments [param] base filename for fragments
  --manifest  [param] manifest file for downloading of fragments
