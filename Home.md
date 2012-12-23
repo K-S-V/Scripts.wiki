@@ -46,6 +46,9 @@ You can use script with following switches:
 ### Proper switch usage:
 
 1. ###### Grabbing the *manifest* and *auth* parameter with Firefox
+###### HDS Link Detector Add-on
+i have also written a pretty basic [Firefox add-on] (http://www.mediafire.com/file/lhgww78dywz8laq/hds-link-detector.xpi) to auto-detect HDS link and generate proper command line which you can simply paste in command prompt. whenever a link is detected it shows a notification which remains visible for few seconds. clicking on this notification will copy the generated command to clipboard. i have tested it with pluzz.fr, fora.tv, nrk.no and few other sites and it seems to work pretty well. though i have no intention to work on it any further it still serves as a good cross-platform helper tool to easily grab HDS videos. drag drop [this xpi file] (http://www.mediafire.com/file/lhgww78dywz8laq/hds-link-detector.xpi) on Firefox to install it. it will show up in add-on bar (Ctrl + /). clicking the icon will enable or disable the link detection.
+###### Manual method
 Press **Ctrl+Shift+K** to open the inbuilt web console. type **.f4m** in search filter to grab the manifest url. 
 ```
 http://some.website.com/video/manifest.f4m?foobar
