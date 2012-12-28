@@ -47,7 +47,7 @@ You can use script with following switches:
 
 1. ###### Grabbing the *manifest* and *auth* parameter with Firefox
 ###### HDS Link Detector Add-on
-i have also written a pretty basic [Firefox add-on] (http://www.mediafire.com/file/lhgww78dywz8laq/hds-link-detector.xpi) to auto-detect HDS link and generate proper command line which you can simply paste in command prompt. whenever a link is detected it shows a notification which remains visible for few seconds. clicking on this notification will copy the generated command to clipboard. i have tested it with pluzz.fr, fora.tv, nrk.no and few other sites and it seems to work pretty well. though i have no intention to work on it any further it still serves as a good cross-platform helper tool to easily grab HDS videos. drag drop [this xpi file] (http://www.mediafire.com/file/lhgww78dywz8laq/hds-link-detector.xpi) on Firefox to install it. it will show up in add-on bar (Ctrl + /). clicking the icon will enable or disable the link detection.
+i have also written a pretty basic [Firefox add-on] (http://www.mediafire.com/file/7e04vvxocstr452/hds-link-detector.xpi) to auto-detect HDS link and generate proper command line which you can simply paste in command prompt. whenever a link is detected it shows a notification which remains visible for few seconds. clicking on this notification will copy the generated command to clipboard. i have tested it with pluzz.fr, fora.tv, nrk.no and few other sites and it seems to work pretty well. though i have no intention to work on it any further it still serves as a good cross-platform helper tool to easily grab HDS videos. drag drop [this xpi file] (http://www.mediafire.com/file/7e04vvxocstr452/hds-link-detector.xpi) on Firefox to install it. it will show up in add-on bar (Ctrl + /). clicking the icon will enable or disable the link detection.
 ###### Manual method
 Press **Ctrl+Shift+K** to open the inbuilt web console. type **.f4m** in search filter to grab the manifest url. 
 ```
@@ -75,7 +75,7 @@ You can pass the *proxy* parameter in any of the following formats:
 
 ### Installing PHP for dummies:
 
-1. Download [PHP 5.4](http://windows.php.net/downloads/releases/php-5.4.9-Win32-VC9-x86.zip) and extract it to **C:\PHP** folder.
+1. Download [PHP 5.4](http://windows.php.net/downloads/releases/php-5.4.10-Win32-VC9-x86.zip) and extract it to **C:\PHP** folder.
 
 2. Download [PHP.ini](http://www.mediafire.com/file/73pmlxqeuwdwdep/PHP.ini) and copy it to the same folder.
 
@@ -83,7 +83,7 @@ You can pass the *proxy* parameter in any of the following formats:
 <pre><strong>;</strong>C:\PHP</pre>
 4. Open cmd prompt and type **php -v**. if you have done above steps correctly then you will see something like following.
 <pre>
-PHP 5.4.9 (cli) (built: Nov 21 2012 19:54:46)
+PHP 5.4.10 (cli) (built: Dec 19 2012 20:33:34)
 Copyright (c) 1997-2012 The PHP Group
 Zend Engine v2.4.0, Copyright (c) 1998-2012 Zend Technologies
 </pre>
