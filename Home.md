@@ -75,7 +75,7 @@ You can pass the *proxy* parameter in any of the following formats:
 
 ### Installing PHP for dummies:
 
-1. Download [PHP 5.4](http://windows.php.net/downloads/releases/php-5.4.11-Win32-VC9-x86.zip) and extract it to **C:\PHP** folder.
+1. Download [PHP 5.4](http://windows.php.net/downloads/releases/php-5.4.12-Win32-VC9-x86.zip) and extract it to **C:\PHP** folder.
 
 2. Download [PHP.ini](http://www.mediafire.com/file/73pmlxqeuwdwdep/PHP.ini) and copy it to the same folder.
 
@@ -83,7 +83,7 @@ You can pass the *proxy* parameter in any of the following formats:
 <pre><strong>;</strong>C:\PHP</pre>
 4. Open cmd prompt and type **php -v**. if you have done above steps correctly then you will see something like following.
 <pre>
-PHP 5.4.11 (cli) (built: Jan 16 2013 20:26:43)
+PHP 5.4.12 (cli) (built: Feb 19 2013 21:26:22)
 Copyright (c) 1997-2013 The PHP Group
 Zend Engine v2.4.0, Copyright (c) 1998-2013 Zend Technologies
 </pre>
