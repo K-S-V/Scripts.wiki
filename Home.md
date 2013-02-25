@@ -33,6 +33,7 @@ You can use script with following switches:
  --duration  [param] stop recording after specified number of seconds
  --filesize  [param] split output file in chunks of specified size (MB)
  --fragments [param] base filename for fragments
+ --fixwindow [param] timestamp gap between frames to consider as timeshift
  --manifest  [param] manifest file for downloading of fragments
  --outdir    [param] destination folder for output file
  --outfile   [param] filename to use for output file
