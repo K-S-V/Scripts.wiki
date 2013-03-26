@@ -48,7 +48,7 @@ You can use script with following switches:
 
 1. ###### Grabbing the *manifest* and *auth* parameter with Firefox
 ###### HDS Link Detector Add-on
-i have also written a pretty basic [Firefox add-on] (https://addons.mozilla.org/en-US/firefox/addon/hds-link-detector/) to auto-detect HDS link and generate proper command line which you can simply paste in command prompt. whenever a link is detected it shows a notification which remains visible for few seconds. clicking on this notification will copy the generated command to clipboard. i have tested it with pluzz.fr, fora.tv, nrk.no and few other sites and it seems to work pretty well. though i have no intention to work on it any further it still serves as a good cross-platform helper tool to easily grab HDS videos. installed add-on will show up in add-on bar (Ctrl + /). clicking the add-on icon will enable or disable the link detection.
+i have also written a pretty basic [Firefox add-on] (https://addons.mozilla.org/addon/hds-link-detector/) to auto-detect HDS link and generate proper command line which you can simply paste in command prompt. whenever a link is detected it shows a notification which remains visible for few seconds. clicking on this notification will copy the generated command to clipboard. i have tested it with pluzz.fr, fora.tv, nrk.no and few other sites and it seems to work pretty well. though i have no intention to work on it any further it still serves as a good cross-platform helper tool to easily grab HDS videos. installed add-on will show up in add-on bar (Ctrl + /). clicking the add-on icon will enable or disable the link detection.
 ###### Manual method
 Press **Ctrl+Shift+K** to open the inbuilt web console. type **.f4m** in search filter to grab the manifest url. 
 ```
@@ -74,9 +74,9 @@ You can pass the *proxy* parameter in any of the following formats:
 4. ###### Useragent
 *useragent* switch is normally used along with *auth* parameter. you must use the User-Agent string of the same browser from which you have copied the *auth* string.
 
-### Installing PHP for dummies:
+### Installing PHP for dummies (Windows only):
 
-1. Download [PHP 5.4](http://windows.php.net/downloads/releases/php-5.4.12-Win32-VC9-x86.zip) and extract it to **C:\PHP** folder.
+1. Download [PHP 5.4](http://windows.php.net/download/) zip package and extract it to **C:\PHP** folder.
 
 2. Download [PHP.ini](http://www.mediafire.com/file/73pmlxqeuwdwdep/PHP.ini) and copy it to the same folder.
 
@@ -84,7 +84,7 @@ You can pass the *proxy* parameter in any of the following formats:
 <pre><strong>;</strong>C:\PHP</pre>
 4. Open cmd prompt and type **php -v**. if you have done above steps correctly then you will see something like following.
 <pre>
-PHP 5.4.12 (cli) (built: Feb 19 2013 21:26:22)
+PHP 5.4.13 (cli) (built: Mar 15 2013 02:07:14)
 Copyright (c) 1997-2013 The PHP Group
 Zend Engine v2.4.0, Copyright (c) 1998-2013 Zend Technologies
 </pre>
