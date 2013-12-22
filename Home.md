@@ -35,6 +35,7 @@ You can use script with following switches:
  --fragments [param] base filename for fragments
  --fixwindow [param] timestamp gap between frames to consider as timeshift
  --manifest  [param] manifest file for downloading of fragments
+ --maxspeed  [param] maximum bandwidth consumption (KB) for fragment downloading
  --outdir    [param] destination folder for output file
  --outfile   [param] filename to use for output file
  --parallel  [param] number of fragments to download simultaneously
@@ -84,7 +85,7 @@ You can pass the *proxy* parameter in any of the following formats:
 <pre><strong>;</strong>C:\PHP</pre>
 4. Open cmd prompt and type **php -v**. if you have done above steps correctly then you will see something like following.
 <pre>
-PHP 5.4.13 (cli) (built: Mar 15 2013 02:07:14)
+PHP 5.4.21 (cli) (built: Oct 16 2013 21:09:16)
 Copyright (c) 1997-2013 The PHP Group
 Zend Engine v2.4.0, Copyright (c) 1998-2013 Zend Technologies
 </pre>
