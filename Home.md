@@ -20,7 +20,7 @@ or
 php AdobeHDS.php MyVideo-Seg1-Frag
 ```
 ### Usage:
-You can use script with following switches:
+You can use the script with following options:
 <pre>
 --help              displays this help
 --debug             show debug output
@@ -73,7 +73,7 @@ You can pass the *proxy* parameter in any of the following formats:
  * ``` socks4://1.2.3.4:1234 ```
  * ``` socks5://1.2.3.4:1234 ```
 
-You can also use *fproxy* switch to force the downloading of fragments through proxy.
+By default proxy is only used for downloading of manifest but you can use *fproxy* switch to force the downloading of fragments through proxy.
 
 ###### 4. Useragent
 *useragent* switch is normally used along with *auth* parameter. you must use the User-Agent string of the same browser from which you have copied the *auth* string.
