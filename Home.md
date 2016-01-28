@@ -7,7 +7,7 @@ php AdobeHDS.php --manifest "your_manifest_url" --delete
 
 If you fragments are serially numbered without a base filename (1.f4f, 2.f4f, … 99.f4f) then you can run the script without any parameter, and it will look for the fragments in current directory and output will be saved as Joined.flv.
 
-However if your fragments are named with base filename (MyVideo-Seg1-Frag1.f4f, MyVideo-Seg1-Frag2.f4f, … .MyVideo-Seg1-Frag99.f4f) then you can pass the base filename with *fragments* switch to the script and it will look for the fragments starting with this name, and output will be saved as MyVideo-Seg1-Frag.flv. **f4f extension is optional.**
+However if your fragments are named with base filename (MyVideo-Seg1-Frag1.f4f, MyVideo-Seg1-Frag2.f4f, … MyVideo-Seg1-Frag99.f4f) then you can pass the base filename with *fragments* switch to the script and it will look for the fragments starting with this name, and output will be saved as MyVideo-Seg1-Frag.flv. **f4f extension is optional.**
 
 1.f4f, 2.f4f, … 99.f4f
 ```
